@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>cantina da nonna</title>
+        <link rel="stylesheet" href="public/style/index.css">
+    </head>
+        <body>
+            <nav>
+                <a href="index.html">inicio</a>
+                 <a href="cardapio.html">cardapio</a>
+                <a href="reserva.html">reserva</a>
+                <a href="cadrasto-produto.
+                html">cadrasto de produto</a>
+            </nav>
+            <h1>reserva de mesa </h1>
+            <p>preencha os dados abaixo para simular uma reserva na cantina da nonna.</p>
+
+
+            <form>
+                <fieldset>
+                    <legend>Dados do cliente</legend>
+                    <p>
+                        <label> for="nome"Nome completo:</label> 
+                        <br>
+                        <input type ="text" id="nome"name ="nome"placeholder="Ex.: maria silva" required minlength="3">
+                        </p>
+                        <p>
+                        <label>  for="email">E-mail:</label><br>
+                        <input type ="text" id="nome"name ="email"
+                        placeholder="Ex.: maria@email.com" required>
+                    </p>
+                    <p>
+
+                        <label for="telefone"> Telefone:</label><br>
+                        <input type="tel" id="telefone" name="telefone" placeholder="Ex.: (48) 98765-321" required>
+                    </p>
+                    </fieldset>
+                        <legend>dados da reserva </legend>
+                        <p>
+                            <label for="data">Data da reserva</label><br>
+                          <input type="time" id="horario"name="horario" required>
+                           </p>
+                           <p>
+                            <label for="pessoas">quantidade de pessoas:</label><br>
+                            <input type="nunber" id="pessoas"name="pessoas" placeholder="Ex.:4" required min="1" max="20">
+                            </p>
+                            <p>Area dessejada</p>
+                            <input type="radio" id="area-interna" name="area"value="interna" required>
+                            <label for="area-interna">Àrea-interna</label> <br>         
+                            <input type="radio" id="area-externa" name="area"value="externa" required>
+                            <label for="area-externa">Àrea-externa</label> <br>   
+                            <input type="radio" id="area-indiferente" name="area"value="indiferente" required>
+                            <label for="area-indiferente">indiferente</label> <br> 
+                            <p>preferencias</p>
+                            <input type="checkbox" id="cadeirao"name="preferencias" value="cadeirao"> 
+                            <label for="cadeirao">preciso de um caldeirao infantil</label> <br> 
+                            <input type="checkbox" id="aniversario" name="preferencias"value="aniversario">
+                            <label for="aniversario">é uma comemoração de aniversário</label> <br> 
+                            <input type="checkbox" id="acessibilidade" name="preferencias"value="acessibilidade">
+                           <label for="acessibilidade">preciso de acessibilidade</label> <br>  
+                           <p>
+                                <label for="observacoes">observacoes:</label> <br>  
+                                <textarea id="observacoes" name="observacoes" rows="4" cols="40" placeholder="Ex.: mesa perto da janela"></textarea>
+                                </p>
+                                </fieldset>
+                                <P>
+                                <inpot type="checkbox" id="confirmacao"nome="confirmacao" required=>
+                                <label for="confirmacao">confirmo que os dados da reserva estao corretos</label>
+                                </p>
+                                <button type="submit">enviar reserva </button>
+                                <button type="reset">limpar formulario </button>
+                            </form>
+                            <a href="/">voltar</a>
+                                <footer>
+                                    <h2>localização</h2>
+                                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3040.6141553945954!2d-49.51810983863712!3d-28.976080036139205!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x95222f5378eb7ac1%3A0xcb8f60aeb5303892!2sJoadri%20graphic%20Representa%C3%A7%C3%B5es!5e1!3m2!1spt-BR!2sbr!4v1784248220153!5m2!1spt-BR!2sbr" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+                                    <p>&copy; 2026 cantina da Nonna</p>
+                                </footer>
+                            </body>
